@@ -7,6 +7,7 @@
 
 | 名称 | 网址 | 支持的模型 | 备注 |
 | :--- | :--- | :--- | :--- |
+| YisamaAPI | [https://api.yisama.asia/](https://api.yisama.asia/) | GPT、Claude、DeepSeek 等 | 注册赠 1 美元，余额长期有效；另有全站每日共享额度，用完即止，其他分组按量计费。 |
 | API小风车 | [`https://api.svips.org`](https://api.svips.org) | 国产大模型Claude。 | 需要登录才能使用。 |
 | x5m5x | [`https://api.x5m5x.com`](https://api.x5m5x.com) | 国产大模型Claude、GPT、Gemini、Antigravity 等。 | 提供卡密购买渠道；支持订阅转API、会话保持、按量计费。 |
 | UUAPI | [`https://uuapi.net`](https://uuapi.net) | Claude、GPT、Gemini。 | 兼容 OpenAI 接口风格 |
