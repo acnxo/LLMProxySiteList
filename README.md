@@ -132,6 +132,7 @@
 | XYChatAI | [`https://new.xychatai.com/`](https://new.xychatai.com/) | - | AI 对话与编程中转服务，支持多模型接入。 |
 | 88Code | [`https://www.88code.ai/`](https://www.88code.ai/) | - | AI 编程助手中转平台，专注代码生成场景。 |
 | MikuCode | [`https://mikucode.xyz/`](https://mikucode.xyz/) | - | 轻量级 AI 编程中转站，界面简洁易用。 |
+| MixAI | [`https://imixai.xyz`](https://imixai.xyz/) | GPT、Claude、Gemini、DeepSeek、Qwen 等 | 可在[模型目录](https://imixai.xyz/pricing)按模型查看请求格式和计费分组。 |
 | SparkCode | [`https://sparkcode.top/`](https://sparkcode.top/) | - | AI 编程中转服务，支持多种代码生成模型。 |
 | UUCode | [`https://www.uucode.org/`](https://www.uucode.org/) | - | 多模型编程助手中转站，界面友好易上手。 |
 | Routin AI | [`https://routin.ai/`](https://routin.ai/) | - | AI 模型路由中转服务，支持智能负载均衡。 |
